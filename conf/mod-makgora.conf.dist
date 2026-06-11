@@ -1,0 +1,125 @@
+################################################################################
+# mod-battle-royale configuration
+# Copy this file to mod-battle-royale.conf and adjust values as needed.
+################################################################################
+
+[worldserver]
+
+########################################
+# Timing
+########################################
+
+# How long (in minutes) between zone elimination waves during an active round
+# Default: 20
+BattleRoyale.RoundIntervalMinutes = 2
+
+# How long (in minutes) the intermission lasts between rounds
+# Default: 15
+BattleRoyale.IntermissionMinutes = 15
+
+# How many seconds before a zone wipe to announce and begin the countdown
+# Default: 60
+BattleRoyale.AnnouncementWarnSeconds = 60
+
+########################################
+# Zone Elimination
+########################################
+
+# Percentage of active (non-capital, non-burnt) zones to wipe each interval
+# Default: 50
+BattleRoyale.ZoneWipePercent = 50
+
+########################################
+# Character Setup
+########################################
+
+# Level all new characters are set to on creation
+# Default: 60
+BattleRoyale.StartingLevel = 60
+
+# Maximum item ID considered "vanilla" — items above this are excluded from loot
+# Default: 24000
+BattleRoyale.MaxItemId = 24000
+
+########################################
+# Loot
+########################################
+
+# Minimum number of random items dropped per mob kill
+# Default: 1
+BattleRoyale.LootMinItems = 1
+
+# Maximum number of random items dropped per mob kill
+# Default: 3
+BattleRoyale.LootMaxItems = 3
+
+# Rarity bias for random loot. Higher values make common items more likely.
+# The system uses weighted random selection:
+#   Poor(1)=bias^4, Common(2)=bias^3, Uncommon(3)=bias^2, Rare(4)=bias, Epic(5)=1, Legendary(6)=1
+# Default: 10
+BattleRoyale.LootRarityBias = 10
+
+# Percentage of a dead player's bag items that drop on death (0-100)
+# Equipped items always drop fully
+# Default: 50
+BattleRoyale.PlayerLootBagPercent = 50
+
+########################################
+# Economy
+########################################
+
+# Disable gold drops from all sources
+# Default: 1
+BattleRoyale.DisableGold = 1
+
+# Make all vendor purchases free
+# Default: 1
+BattleRoyale.FreeVendors = 1
+
+# Disable durability loss on death and damage
+# Default: 1
+BattleRoyale.DisableDurabilityLoss = 1
+
+# Disable the mail system
+# Default: 1
+BattleRoyale.DisableMail = 1
+
+# Disable the auction house
+# Default: 1
+BattleRoyale.DisableAuctionHouse = 1
+
+# Remove soulbinding from all items (BoP/BoE all become freely tradeable)
+# Default: 1
+BattleRoyale.DisableSoulbinding = 1
+
+########################################
+# Restrictions
+########################################
+
+# Disable party and raid formation
+# Default: 1
+BattleRoyale.DisableParties = 1
+
+# Disable battleground queuing
+# Default: 1
+BattleRoyale.DisableBattlegrounds = 1
+
+# Disable entry into instanced dungeons and raids
+# Default: 1
+BattleRoyale.DisableInstances = 1
+
+# Disable hearthstone usage
+# Default: 1
+BattleRoyale.DisableHearthstone = 1
+
+# Disable Death Knight creation
+# Default: 1
+BattleRoyale.DisableDeathKnights = 1
+
+########################################
+# Capital City Zone IDs (do not change unless you know what you're doing)
+########################################
+
+# Orgrimmar=1637, Stormwind=1519, Ironforge=1537,
+# Darnassus=1657, ThunderBluff=1638, Undercity=1497
+BattleRoyale.CapitalZoneIds = 1637,1519,1537,1657,1638,1497
